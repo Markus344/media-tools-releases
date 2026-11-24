@@ -1,14 +1,22 @@
 # Media Tools — downloads
 
-Installers for **Media Tools**, a small app that prepares Spotify and YouTube media as local files for ProPresenter and other presentation or audio software, and turns chord sheets into ProPresenter slide text. It runs on your own computer in its own window and is in Norwegian.
+Installers for **Media Tools**, small apps that prepare Spotify and YouTube media as local files for ProPresenter and other presentation or audio software, and turn chord sheets into ProPresenter slide text. They run on your own computer in their own window and are in Norwegian.
 
 ## Download
 
-Open the [latest release](https://github.com/Markus344/media-tools-releases/releases/latest) and download the file for your computer:
+Media Tools comes as three apps (since 3.2). Open the [latest release](https://github.com/Markus344/media-tools-releases/releases/latest) and download the one you need:
 
-- **Windows 10/11 (64-bit):** `Media-Tools-Setup-<version>.exe`. Run it, then open Media Tools from the Start menu or the desktop.
-- **Mac with Apple Silicon (M1 or newer), macOS 14 or newer:** `Media-Tools-Mac-Apple-Silicon-<version>.dmg`. Open it, drag **Media Tools** to **Applications** (Programmer), then open it from there. The first start takes a few extra seconds while the app sets up its download engine.
-- **Mac with an Intel processor:** version 3.0 does not run on Intel Macs. Keep using [2.8.0](https://github.com/Markus344/media-tools-releases/releases/tag/v2.8.0) (`Media-Tools-Mac-2.8.0.zip`).
+| App | What it does | Windows 10/11 (64-bit) | Mac with Apple Silicon (M1 or newer), macOS 14+ |
+| --- | --- | --- | --- |
+| **Media Tools** | Both of the two below | `Media-Tools-Setup-<version>.exe` | `Media-Tools-Mac-Apple-Silicon-<version>.dmg` |
+| **Media Tools Nedlaster** | Music and video from Spotify and YouTube | `Media-Tools-Setup-Nedlaster-<version>.exe` | `Media-Tools-Nedlaster-Apple-Silicon-<version>.dmg` |
+| **Media Tools Tekstimport** | Chord sheets to ProPresenter slide text; works offline | `Media-Tools-Tekstimport-Setup-<version>.exe` | `Media-Tools-Tekstimport-Apple-Silicon-<version>.dmg` |
+
+- **Windows:** run the installer, then open the app from the Start menu or the desktop.
+- **Mac:** open the .dmg, drag the app to **Applications** (Programmer), then open it from there. The first start of Media Tools and Media Tools Nedlaster takes a few extra seconds while the app sets up its download engine.
+- **Mac with an Intel processor:** version 3 does not run on Intel Macs. Keep using [2.8.0](https://github.com/Markus344/media-tools-releases/releases/tag/v2.8.0) (`Media-Tools-Mac-2.8.0.zip`).
+
+Media Tools and Media Tools Nedlaster share their downloads and remembered songs, so only one of them can be open at a time.
 
 Each release also lists the SHA-256 checksums of its files in `SHA256SUMS.txt`.
 
@@ -23,7 +31,7 @@ Do not turn off your computer's security protections.
 
 ## Updates
 
-Media Tools tells you when a new version is published here. Download the new installer and run it (Windows), or drag the new app to Applications and replace the old one (Mac). Your settings, download history and downloaded media are kept. Updating from 2.x: the Spotify Client ID has to be pasted once more.
+Each app tells you when a new version of it is published here. Download the new installer and run it (Windows), or drag the new app to Applications and replace the old one (Mac). Your settings, download history and downloaded media are kept. Updating from 2.x: the Spotify Client ID has to be pasted once more.
 
 The download engine (yt-dlp) updates itself when the app opens. If YouTube downloads stop working, choose **Se etter oppdatering** under **Nedlastingsmotor** in the app. If the app says a tool is missing, **Vis detaljer** under **Nedlastingsmotor** shows what it answered.
 
