@@ -33,7 +33,7 @@ Do not turn off your computer's security protections.
 
 Each app tells you when a new version of it is published here. Download the new installer and run it (Windows), or drag the new app to Applications and replace the old one (Mac). Your settings, download history and downloaded media are kept. Updating from 2.x: the Spotify Client ID has to be pasted once more.
 
-The download engine (yt-dlp) updates itself when the app opens. If YouTube downloads stop working, choose **Se etter oppdatering** under **Nedlastingsmotor** in the app. If the app says a tool is missing, **Vis detaljer** under **Nedlastingsmotor** shows what it answered.
+The download engine (yt-dlp) updates itself when the app opens. If YouTube downloads stop working, choose **Se etter oppdatering** under **Innstillinger → Nedlastingsmotor** in the app. If the app says a tool is missing, **Vis detaljer** in the same place shows what it answered.
 
 ## Please note
 
